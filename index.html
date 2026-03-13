@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Шифратор: Цезар, Віженер, Гамування</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <h2>Лабораторна робота: Історичні шифри</h2>
+
+    <div class="section">
+      <label>Вхідний текст:</label>
+      <textarea
+        id="inputText"
+        placeholder="Введіть текст українською або англійською..."
+      ></textarea>
+    </div>
+
+    <div class="section">
+      <h3>1. Шифр Цезаря</h3>
+      <p><small>Ключ — день виконання (13)</small></p>
+      <label>Зсув (число):</label>
+      <input type="number" id="caesarKey" value="13" />
+      <br />
+      <button onclick="processCaesar(true)">Зашифрувати</button>
+      <button onclick="processCaesar(false)">Розшифрувати</button>
+      <p>Результат:</p>
+      <div id="caesarResult" class="result"></div>
+    </div>
+
+    <div class="section">
+      <h3>2. Шифр Віженера</h3>
+      <label>Ключове слово:</label>
+      <input type="text" id="vigenereKey" />
+      <br />
+      <button onclick="processVigenere(true)">Зашифрувати</button>
+      <button onclick="processVigenere(false)">Розшифрувати</button>
+      <p>Результат:</p>
+      <div id="vigenereResult" class="result"></div>
+    </div>
+
+    <div class="section">
+      <h3>3. Шифр Гамування (Додатково)</h3>
+      <p>
+        <small>Ключ ( англійською, щоб не виходити за межі Unicode): </small>
+      </p>
+      <label>Гама (Ключова фраза):</label>
+      <input type="text" id="gammaKey" placeholder="КлокунОлексій1303" />
+      <br />
+      <button onclick="processGamma(true)">Зашифрувати</button>
+      <button onclick="processGamma(false)">Розшифрувати</button>
+      <p>Результат (літерний):</p>
+      <div id="gammaResult" class="result"></div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
